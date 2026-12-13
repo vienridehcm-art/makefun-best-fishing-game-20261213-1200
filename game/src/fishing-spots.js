@@ -1,0 +1,20 @@
+// fishing-spots.js — 8 waters, each with its own palette, scenery kind,
+// depth profile and bite character. Species lists live in species-catalog.js.
+export const SPOTS = [
+  { name:'Lantern Lake',  kind:'lake',      depth:'6 m',  bite:1.0,  desc:'Still water, paper lanterns, koi at dusk.',
+    sky:['#2b3a67','#e8875a'], hill:'#33415e', hill2:'#24304a', water:['#2e6f8e','#173f5c'], accent:'#ffb35c' },
+  { name:'Willow River',  kind:'river',     depth:'3 m',  bite:1.1,  desc:'A slow green river under trailing willows.',
+    sky:['#7fc4e8','#e8f6ff'], hill:'#5d8a5a', hill2:'#3f6b45', water:['#3f9a8a','#1f5f63'], accent:'#bfe89a' },
+  { name:'Coral Bay',     kind:'sea',       depth:'14 m', bite:1.05, desc:'Warm shallows over coral heads and sand.',
+    sky:['#57b6e8','#eafaff'], hill:'#3f8a7a', hill2:'#2b6b63', water:['#27b3c9','#0f6b8e'], accent:'#ff9a7a' },
+  { name:'Mist Marsh',    kind:'marsh',     depth:'2 m',  bite:0.9,  desc:'Reeds, fog and things that lurk unseen.',
+    sky:['#8aa3a8','#e6efe9'], hill:'#5a7263', hill2:'#40564a', water:['#4d7a72','#27473f'], accent:'#d8e8b8' },
+  { name:'Thunder Falls', kind:'falls',     depth:'5 m',  bite:1.15, desc:'White water below a roaring waterfall.',
+    sky:['#6aa8d8','#f2fbff'], hill:'#4a6b7a', hill2:'#33505e', water:['#4db3c9','#1f6b8a'], accent:'#ffffff' },
+  { name:'Pine Reservoir',kind:'reservoir', depth:'18 m', bite:0.95, desc:'Deep cold water between pine ridges.',
+    sky:['#8fc0e0','#f4f9ff'], hill:'#3d6b52', hill2:'#2a4f3c', water:['#2f7a9e','#14425e'], accent:'#ffd76a' },
+  { name:'Golden Estuary',kind:'estuary',   depth:'8 m',  bite:1.1,  desc:'Where the river turns gold and meets the sea.',
+    sky:['#e8a35c','#ffe8c8'], hill:'#7a6b4d', hill2:'#5a4f38', water:['#b8874d','#6b4f2f'], accent:'#ffe28a' },
+  { name:'Starlight Deep',kind:'deep',      depth:'60 m', bite:0.8,  desc:'Open night ocean. Legends swim here.',
+    sky:['#0d1430','#2b3a6b'], hill:'#16204a', hill2:'#0d1638', water:['#1b3a6b','#0a1c3d'], accent:'#9adfff' },
+];
